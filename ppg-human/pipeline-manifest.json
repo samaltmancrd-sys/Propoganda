@@ -1,0 +1,442 @@
+{
+ "generated": "2026-12-07T11:24:51.368Z",
+ "pipeline": [
+  "passes 1-7: fold, noop, strings, opaque, debracket, deshadow, prettier (idempotent Babel AST pipeline)",
+  "pass 8: heuristic semantic rename (evidence-based: strings, chrome.* APIs, DOM, events)",
+  "pass 9: header + section banners",
+  "Stage 2 restore per decode-codex skill: sequence-split, loop-counter rename, base91 shape rename, suffix collapse, smart-rename mechanical rules, extract + LLM-as-renamer batches (cached), scope-safe apply, annotate (JSDoc/numbers/OVERVIEW), quality gate",
+  "final refinement round (v4): universal function annotation incl. IIFE callees/array/ternary shapes, textual SUMMARY adjacency detection (fixes Babel comment re-attachment), map provenance merge (humanize3 + LLM caches)"
+ ],
+ "skill": "github.com/JimLiu/decode-codex -> .agents/skills/deobfuscate-javascript",
+ "naming": "LLM suggests names only; all application is AST-level (Babel scope.rename); collision-checked; parse-verified after every stage; re-runs byte-identical (idempotent, 23/23 proven)",
+ "files": [
+  {
+   "file": "auth/auth-service.deob.js",
+   "kb": 216.6,
+   "lines": 4737,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 178,
+   "functionsDocumented": 178,
+   "residueNames": 0,
+   "mapEntries": 455,
+   "vendored": false
+  },
+  {
+   "file": "auth/auth-ui.deob.js",
+   "kb": 301.9,
+   "lines": 6385,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 237,
+   "functionsDocumented": 237,
+   "residueNames": 0,
+   "mapEntries": 507,
+   "vendored": false
+  },
+  {
+   "file": "auth/wasm/auth-wasm-wrapper-loader.deob.js",
+   "kb": 92.2,
+   "lines": 2128,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 81,
+   "functionsDocumented": 81,
+   "residueNames": 0,
+   "mapEntries": 71,
+   "vendored": false
+  },
+  {
+   "file": "auth/wasm/auth-wasm-wrapper.deob.js",
+   "kb": 118.7,
+   "lines": 2533,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 95,
+   "functionsDocumented": 95,
+   "residueNames": 0,
+   "mapEntries": 232,
+   "vendored": false
+  },
+  {
+   "file": "auth/wasm/pkg/auth_wasm.deob.js",
+   "kb": 166.9,
+   "lines": 3828,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 135,
+   "functionsDocumented": 135,
+   "residueNames": 0,
+   "mapEntries": 321,
+   "vendored": true
+  },
+  {
+   "file": "auth/wasm/wasm-module-loader.deob.js",
+   "kb": 39,
+   "lines": 816,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 23,
+   "functionsDocumented": 23,
+   "residueNames": 0,
+   "mapEntries": 71,
+   "vendored": false
+  },
+  {
+   "file": "autofill/autofill.deob.js",
+   "kb": 210.1,
+   "lines": 4260,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 159,
+   "functionsDocumented": 159,
+   "residueNames": 0,
+   "mapEntries": 362,
+   "vendored": false
+  },
+  {
+   "file": "autofill/random-generator.deob.js",
+   "kb": 80.1,
+   "lines": 2015,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 52,
+   "functionsDocumented": 52,
+   "residueNames": 0,
+   "mapEntries": 62,
+   "vendored": false
+  },
+  {
+   "file": "background/background.deob.js",
+   "kb": 378.3,
+   "lines": 8427,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 295,
+   "functionsDocumented": 295,
+   "residueNames": 0,
+   "mapEntries": 648,
+   "vendored": false
+  },
+  {
+   "file": "content/dashboardBlur.deob.js",
+   "kb": 81.7,
+   "lines": 1831,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 64,
+   "functionsDocumented": 64,
+   "residueNames": 0,
+   "mapEntries": 178,
+   "vendored": false
+  },
+  {
+   "file": "content/emailBlur.deob.js",
+   "kb": 85.1,
+   "lines": 1904,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 66,
+   "functionsDocumented": 66,
+   "residueNames": 0,
+   "mapEntries": 298,
+   "vendored": false
+  },
+  {
+   "file": "crypto/crypto-js.min.deob.js",
+   "kb": 187.3,
+   "lines": 3848,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 117,
+   "functionsDocumented": 117,
+   "residueNames": 0,
+   "mapEntries": 695,
+   "vendored": true
+  },
+  {
+   "file": "crypto/encryption-utils.deob.js",
+   "kb": 85.9,
+   "lines": 1874,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 57,
+   "functionsDocumented": 57,
+   "residueNames": 0,
+   "mapEntries": 249,
+   "vendored": false
+  },
+  {
+   "file": "data/datainjector.deob.js",
+   "kb": 109.2,
+   "lines": 2476,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 83,
+   "functionsDocumented": 83,
+   "residueNames": 0,
+   "mapEntries": 97,
+   "vendored": false
+  },
+  {
+   "file": "fingerprint/fingerprint.deob.js",
+   "kb": 491.6,
+   "lines": 9908,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 352,
+   "functionsDocumented": 352,
+   "residueNames": 0,
+   "mapEntries": 851,
+   "vendored": false
+  },
+  {
+   "file": "gateways/billvoice/billvoicecontent.deob.js",
+   "kb": 328,
+   "lines": 6218,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 214,
+   "functionsDocumented": 214,
+   "residueNames": 0,
+   "mapEntries": 505,
+   "vendored": false
+  },
+  {
+   "file": "gateways/billvoice/injectbillvoice.deob.js",
+   "kb": 268.6,
+   "lines": 5838,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 209,
+   "functionsDocumented": 209,
+   "residueNames": 0,
+   "mapEntries": 444,
+   "vendored": false
+  },
+  {
+   "file": "gateways/stripe/injectpayment.deob.js",
+   "kb": 175.2,
+   "lines": 3974,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 147,
+   "functionsDocumented": 147,
+   "residueNames": 0,
+   "mapEntries": 304,
+   "vendored": false
+  },
+  {
+   "file": "gateways/stripe/paymentcontent.deob.js",
+   "kb": 375.9,
+   "lines": 5960,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 207,
+   "functionsDocumented": 207,
+   "residueNames": 0,
+   "mapEntries": 436,
+   "vendored": false
+  },
+  {
+   "file": "hcaptcha/hcaptcha.bundle.deob.js",
+   "kb": 4410.3,
+   "lines": 77410,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 2545,
+   "functionsDocumented": 2545,
+   "residueNames": 0,
+   "mapEntries": 10920,
+   "vendored": true
+  },
+  {
+   "file": "responses/responseinterceptor.deob.js",
+   "kb": 251.1,
+   "lines": 5348,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 193,
+   "functionsDocumented": 193,
+   "residueNames": 0,
+   "mapEntries": 412,
+   "vendored": false
+  },
+  {
+   "file": "settings/screenshotKeybind.deob.js",
+   "kb": 89.7,
+   "lines": 2012,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 71,
+   "functionsDocumented": 71,
+   "residueNames": 0,
+   "mapEntries": 56,
+   "vendored": false
+  },
+  {
+   "file": "settings/settings.deob.js",
+   "kb": 493.6,
+   "lines": 10650,
+   "humanizeScore": 100,
+   "scoreComponents": {
+    "names": 100,
+    "docs": 100,
+    "header": 100,
+    "numbers": 100,
+    "comments": 100
+   },
+   "functionsSizable": 418,
+   "functionsDocumented": 418,
+   "residueNames": 0,
+   "mapEntries": 935,
+   "vendored": false
+  }
+ ],
+ "totals": {
+  "files": 23,
+  "lines": 174380,
+  "overallScore": 100,
+  "coreScore": 100,
+  "stage1": 100,
+  "stage2Percent": 100,
+  "bindingsDetected": 30740,
+  "bindingsRemaining": 0,
+  "trackedRenameApplications": 19109,
+  "distinctMachineNames": 13042,
+  "jsdocSummaries": 5998,
+  "residualMachineRefs": 0
+ }
+}

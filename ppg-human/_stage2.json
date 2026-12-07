@@ -1,0 +1,195 @@
+{
+ "generatedAt": "2026-12-07T11:19:19.971Z",
+ "detected": 30740,
+ "remaining": 0,
+ "resolved": 30740,
+ "percent": 100,
+ "mapEntries": 0,
+ "refsIn": 98568,
+ "perFile": [
+  {
+   "rel": "auth/auth-service",
+   "detected": 1016,
+   "remaining": 0,
+   "resolved": 1016,
+   "refsIn": 2906,
+   "mapEntries": 0
+  },
+  {
+   "rel": "auth/auth-ui",
+   "detected": 1271,
+   "remaining": 0,
+   "resolved": 1271,
+   "refsIn": 3497,
+   "mapEntries": 0
+  },
+  {
+   "rel": "auth/wasm/auth-wasm-wrapper",
+   "detected": 557,
+   "remaining": 0,
+   "resolved": 557,
+   "refsIn": 1636,
+   "mapEntries": 0
+  },
+  {
+   "rel": "auth/wasm/auth-wasm-wrapper-loader",
+   "detected": 432,
+   "remaining": 0,
+   "resolved": 432,
+   "refsIn": 1315,
+   "mapEntries": 0
+  },
+  {
+   "rel": "auth/wasm/pkg/auth_wasm",
+   "detected": 850,
+   "remaining": 0,
+   "resolved": 850,
+   "refsIn": 2806,
+   "mapEntries": 0
+  },
+  {
+   "rel": "auth/wasm/wasm-module-loader",
+   "detected": 134,
+   "remaining": 0,
+   "resolved": 134,
+   "refsIn": 559,
+   "mapEntries": 0
+  },
+  {
+   "rel": "autofill/autofill",
+   "detected": 892,
+   "remaining": 0,
+   "resolved": 892,
+   "refsIn": 2641,
+   "mapEntries": 0
+  },
+  {
+   "rel": "autofill/random-generator",
+   "detected": 313,
+   "remaining": 0,
+   "resolved": 313,
+   "refsIn": 1007,
+   "mapEntries": 0
+  },
+  {
+   "rel": "background/background",
+   "detected": 1624,
+   "remaining": 0,
+   "resolved": 1624,
+   "refsIn": 4542,
+   "mapEntries": 0
+  },
+  {
+   "rel": "content/dashboardBlur",
+   "detected": 365,
+   "remaining": 0,
+   "resolved": 365,
+   "refsIn": 1130,
+   "mapEntries": 0
+  },
+  {
+   "rel": "content/emailBlur",
+   "detected": 371,
+   "remaining": 0,
+   "resolved": 371,
+   "refsIn": 1176,
+   "mapEntries": 0
+  },
+  {
+   "rel": "crypto/crypto-js.min",
+   "detected": 749,
+   "remaining": 0,
+   "resolved": 749,
+   "refsIn": 2631,
+   "mapEntries": 0
+  },
+  {
+   "rel": "crypto/encryption-utils",
+   "detected": 373,
+   "remaining": 0,
+   "resolved": 373,
+   "refsIn": 1212,
+   "mapEntries": 0
+  },
+  {
+   "rel": "data/datainjector",
+   "detected": 473,
+   "remaining": 0,
+   "resolved": 473,
+   "refsIn": 1457,
+   "mapEntries": 0
+  },
+  {
+   "rel": "fingerprint/fingerprint",
+   "detected": 1847,
+   "remaining": 0,
+   "resolved": 1847,
+   "refsIn": 5070,
+   "mapEntries": 0
+  },
+  {
+   "rel": "gateways/billvoice/billvoicecontent",
+   "detected": 1270,
+   "remaining": 0,
+   "resolved": 1270,
+   "refsIn": 3522,
+   "mapEntries": 0
+  },
+  {
+   "rel": "gateways/billvoice/injectbillvoice",
+   "detected": 1130,
+   "remaining": 0,
+   "resolved": 1130,
+   "refsIn": 3359,
+   "mapEntries": 0
+  },
+  {
+   "rel": "gateways/stripe/injectpayment",
+   "detected": 812,
+   "remaining": 0,
+   "resolved": 812,
+   "refsIn": 2413,
+   "mapEntries": 0
+  },
+  {
+   "rel": "gateways/stripe/paymentcontent",
+   "detected": 1139,
+   "remaining": 0,
+   "resolved": 1139,
+   "refsIn": 3348,
+   "mapEntries": 0
+  },
+  {
+   "rel": "hcaptcha/hcaptcha.bundle",
+   "detected": 11618,
+   "remaining": 0,
+   "resolved": 11618,
+   "refsIn": 42190,
+   "mapEntries": 0
+  },
+  {
+   "rel": "responses/responseinterceptor",
+   "detected": 1115,
+   "remaining": 0,
+   "resolved": 1115,
+   "refsIn": 3205,
+   "mapEntries": 0
+  },
+  {
+   "rel": "settings/screenshotKeybind",
+   "detected": 392,
+   "remaining": 0,
+   "resolved": 392,
+   "refsIn": 1191,
+   "mapEntries": 0
+  },
+  {
+   "rel": "settings/settings",
+   "detected": 1997,
+   "remaining": 0,
+   "resolved": 1997,
+   "refsIn": 5755,
+   "mapEntries": 0
+  }
+ ]
+}

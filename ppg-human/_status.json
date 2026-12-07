@@ -1,0 +1,117 @@
+{
+ "auth/auth-service": {
+  "ok": true,
+  "summary": "auth-service: split=0 rule=0 shape=0 infer=0+0 jsdoc=9 nums=0 residual=0 1s",
+  "ms": 1556
+ },
+ "auth/auth-ui": {
+  "ok": true,
+  "summary": "auth-ui: split=0 rule=0 shape=0 infer=0+0 jsdoc=9 nums=0 residual=0 2s",
+  "ms": 1737
+ },
+ "auth/wasm/auth-wasm-wrapper": {
+  "ok": true,
+  "summary": "auth-wasm-wrapper: split=0 rule=0 shape=0 infer=0+0 jsdoc=5 nums=0 residual=0 1s",
+  "ms": 1061
+ },
+ "auth/wasm/auth-wasm-wrapper-loader": {
+  "ok": true,
+  "summary": "auth-wasm-wrapper-loader: split=0 rule=0 shape=0 infer=0+0 jsdoc=5 nums=0 residual=0 1s",
+  "ms": 893
+ },
+ "auth/wasm/pkg/auth_wasm": {
+  "ok": true,
+  "summary": "auth_wasm: split=0 rule=0 shape=0 infer=0+0 jsdoc=8 nums=0 residual=0 1s",
+  "ms": 1386
+ },
+ "auth/wasm/wasm-module-loader": {
+  "ok": true,
+  "summary": "wasm-module-loader: split=0 rule=0 shape=0 infer=0+0 jsdoc=4 nums=0 residual=0 0s",
+  "ms": 551
+ },
+ "autofill/autofill": {
+  "ok": true,
+  "summary": "autofill: split=0 rule=0 shape=0 infer=0+0 jsdoc=11 nums=0 residual=0 1s",
+  "ms": 1430
+ },
+ "autofill/random-generator": {
+  "ok": true,
+  "summary": "random-generator: split=0 rule=0 shape=0 infer=0+0 jsdoc=4 nums=0 residual=0 1s",
+  "ms": 878
+ },
+ "background/background": {
+  "ok": true,
+  "summary": "background: split=0 rule=0 shape=0 infer=0+0 jsdoc=13 nums=0 residual=0 2s",
+  "ms": 2243
+ },
+ "content/dashboardBlur": {
+  "ok": true,
+  "summary": "dashboardBlur: split=0 rule=0 shape=0 infer=0+0 jsdoc=5 nums=0 residual=0 1s",
+  "ms": 849
+ },
+ "content/emailBlur": {
+  "ok": true,
+  "summary": "emailBlur: split=0 rule=0 shape=0 infer=0+0 jsdoc=5 nums=0 residual=0 1s",
+  "ms": 876
+ },
+ "crypto/crypto-js.min": {
+  "ok": true,
+  "summary": "crypto-js.min: split=0 rule=0 shape=0 infer=0+0 jsdoc=19 nums=0 residual=0 1s",
+  "ms": 1427
+ },
+ "crypto/encryption-utils": {
+  "ok": true,
+  "summary": "encryption-utils: split=0 rule=0 shape=0 infer=0+0 jsdoc=7 nums=0 residual=0 1s",
+  "ms": 887
+ },
+ "data/datainjector": {
+  "ok": true,
+  "summary": "datainjector: split=0 rule=0 shape=0 infer=0+0 jsdoc=6 nums=0 residual=0 1s",
+  "ms": 1049
+ },
+ "fingerprint/fingerprint": {
+  "ok": true,
+  "summary": "fingerprint: split=0 rule=0 shape=0 infer=0+0 jsdoc=47 nums=0 residual=0 2s",
+  "ms": 2630
+ },
+ "gateways/billvoice/billvoicecontent": {
+  "ok": true,
+  "summary": "billvoicecontent: split=0 rule=0 shape=0 infer=0+0 jsdoc=7 nums=0 residual=0 2s",
+  "ms": 1842
+ },
+ "gateways/billvoice/injectbillvoice": {
+  "ok": true,
+  "summary": "injectbillvoice: split=0 rule=0 shape=0 infer=0+0 jsdoc=12 nums=0 residual=0 2s",
+  "ms": 1796
+ },
+ "gateways/stripe/injectpayment": {
+  "ok": true,
+  "summary": "injectpayment: split=0 rule=0 shape=0 infer=0+0 jsdoc=8 nums=0 residual=0 1s",
+  "ms": 1416
+ },
+ "gateways/stripe/paymentcontent": {
+  "ok": true,
+  "summary": "paymentcontent: split=0 rule=0 shape=0 infer=0+0 jsdoc=6 nums=0 residual=0 2s",
+  "ms": 1765
+ },
+ "hcaptcha/hcaptcha.bundle": {
+  "ok": true,
+  "summary": "hcaptcha.bundle: split=0 rule=0 shape=0 infer=0+0 jsdoc=725 nums=0 residual=0 20s",
+  "ms": 19858
+ },
+ "responses/responseinterceptor": {
+  "ok": true,
+  "summary": "responseinterceptor: split=0 rule=0 shape=0 infer=0+0 jsdoc=8 nums=0 residual=0 2s",
+  "ms": 1689
+ },
+ "settings/screenshotKeybind": {
+  "ok": true,
+  "summary": "screenshotKeybind: split=0 rule=0 shape=0 infer=0+0 jsdoc=5 nums=0 residual=0 1s",
+  "ms": 927
+ },
+ "settings/settings": {
+  "ok": true,
+  "summary": "settings: split=0 rule=0 shape=0 infer=0+0 jsdoc=43 nums=0 residual=0 2s",
+  "ms": 2604
+ }
+}

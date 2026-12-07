@@ -1,0 +1,98 @@
+{
+ "parseOk": "23/23",
+ "idempotent": "23/23",
+ "results": {
+  "auth/auth-service": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "auth/auth-ui": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "auth/wasm/auth-wasm-wrapper": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "auth/wasm/auth-wasm-wrapper-loader": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "auth/wasm/pkg/auth_wasm": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "auth/wasm/wasm-module-loader": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "autofill/autofill": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "autofill/random-generator": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "background/background": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "content/dashboardBlur": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "content/emailBlur": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "crypto/crypto-js.min": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "crypto/encryption-utils": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "data/datainjector": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "fingerprint/fingerprint": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "gateways/billvoice/billvoicecontent": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "gateways/billvoice/injectbillvoice": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "gateways/stripe/injectpayment": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "gateways/stripe/paymentcontent": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "hcaptcha/hcaptcha.bundle": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "responses/responseinterceptor": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "settings/screenshotKeybind": {
+   "parse": "ok",
+   "idempotent": true
+  },
+  "settings/settings": {
+   "parse": "ok",
+   "idempotent": true
+  }
+ }
+}

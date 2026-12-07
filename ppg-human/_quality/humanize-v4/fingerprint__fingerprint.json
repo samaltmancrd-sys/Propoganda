@@ -1,0 +1,33 @@
+{
+ "file": "fingerprint",
+ "label": "Browser fingerprint collection module",
+ "vendored": false,
+ "stages": {
+  "seqsplit": {
+   "statementsSplit": 0
+  },
+  "rulerename": {
+   "renamed": 0,
+   "shape": 0
+  },
+  "inferrename": {
+   "round1": {
+    "seen": 0,
+    "applied": 0
+   },
+   "round2": {
+    "seen": 0,
+    "applied": 0
+   }
+  },
+  "annotate": {
+   "jsdoc": 47,
+   "numbers": 0,
+   "overview": false
+  }
+ },
+ "residual": 0,
+ "residualFinal": 0,
+ "ms": 2450,
+ "syntaxOk": true
+}
