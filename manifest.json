@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "PPG V2 (Human-Readable Restore)",
+  "version": "2.0.0",
+  "description": "De-obfuscated, human-readable restoration of the PPG V2 extension bundle.",
+  "permissions": [
+    "storage",
+    "tabs",
+    "activeTab",
+    "scripting",
+    "proxy",
+    "webRequest",
+    "webRequestAuthProvider"
+  ],
+  "action": {},
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background/background.deob.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": [
+        "content/dashboardBlur.deob.js",
+        "content/emailBlur.deob.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
