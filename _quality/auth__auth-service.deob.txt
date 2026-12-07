@@ -1,0 +1,7 @@
+Command failed: bun /home/z/my-project/skills/deobfuscate-javascript/scripts/quality-gate.ts /home/z/my-project/work/human2/auth/auth-service.deob.js --allow-flat
+quality-gate: FAIL /home/z/my-project/work/human2/auth/auth-service.deob.js
+  [short-identifier-density] Short identifier references exceed threshold (50)
+    [{"name":"i","count":53}]
+  [unbound-identifiers] Identifiers are referenced without local bindings: EncryptionUtils, angular, chrome
+    ["EncryptionUtils","angular","chrome"]
+  [missing-provenance-header] Public restored files must start with // Restored from ref/<bundle-root>/<chunk>.js

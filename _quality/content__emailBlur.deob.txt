@@ -1,0 +1,9 @@
+Command failed: bun /home/z/my-project/skills/deobfuscate-javascript/scripts/quality-gate.ts /home/z/my-project/work/human2/content/emailBlur.deob.js --allow-flat
+quality-gate: FAIL /home/z/my-project/work/human2/content/emailBlur.deob.js
+  [non-kebab-filename] Public file/dir names must be kebab-case (lowercase-dash); 'emailBlur.deob.js' is not. React component identifiers stay PascalCase, but their files are kebab (Button → button.tsx).
+    {"basename":"emailBlur.deob.js"}
+  [short-identifier-density] Short identifier references exceed threshold (50)
+    [{"name":"i","count":86}]
+  [unbound-identifiers] Identifiers are referenced without local bindings: angular, chrome
+    ["angular","chrome"]
+  [missing-provenance-header] Public restored files must start with // Restored from ref/<bundle-root>/<chunk>.js

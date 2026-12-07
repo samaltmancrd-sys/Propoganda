@@ -1,0 +1,7 @@
+Command failed: bun /home/z/my-project/skills/deobfuscate-javascript/scripts/quality-gate.ts /home/z/my-project/work/human2/auth/wasm/auth-wasm-wrapper.deob.js --allow-flat
+quality-gate: FAIL /home/z/my-project/work/human2/auth/wasm/auth-wasm-wrapper.deob.js
+  [unresolved-relative-imports] Relative imports must resolve inside the restored output
+    [{"source":"./pkg/auth_wasm.js","resolvedFrom":"/home/z/my-project/work/human2/auth/wasm"}]
+  [unbound-identifiers] Identifiers are referenced without local bindings: angular, buildCharMap
+    ["angular","buildCharMap"]
+  [missing-provenance-header] Public restored files must start with // Restored from ref/<bundle-root>/<chunk>.js

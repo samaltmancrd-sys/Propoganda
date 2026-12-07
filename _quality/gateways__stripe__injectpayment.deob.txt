@@ -1,0 +1,5 @@
+Command failed: bun /home/z/my-project/skills/deobfuscate-javascript/scripts/quality-gate.ts /home/z/my-project/work/human2/gateways/stripe/injectpayment.deob.js --allow-flat
+quality-gate: FAIL /home/z/my-project/work/human2/gateways/stripe/injectpayment.deob.js
+  [unbound-identifiers] Identifiers are referenced without local bindings: angular
+    ["angular"]
+  [missing-provenance-header] Public restored files must start with // Restored from ref/<bundle-root>/<chunk>.js

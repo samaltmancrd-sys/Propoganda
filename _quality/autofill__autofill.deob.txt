@@ -1,0 +1,7 @@
+Command failed: bun /home/z/my-project/skills/deobfuscate-javascript/scripts/quality-gate.ts /home/z/my-project/work/human2/autofill/autofill.deob.js --allow-flat
+quality-gate: FAIL /home/z/my-project/work/human2/autofill/autofill.deob.js
+  [short-identifier-density] Short identifier references exceed threshold (50)
+    [{"name":"i","count":63}]
+  [unbound-identifiers] Identifiers are referenced without local bindings: angular, chrome, detectStripeCheckout, generateRandomAddress, generateRandomName, initiateAutofill, setInputValue
+    ["angular","chrome","detectStripeCheckout","generateRandomAddress","generateRandomName","initiateAutofill","setInputValue"]
+  [missing-provenance-header] Public restored files must start with // Restored from ref/<bundle-root>/<chunk>.js

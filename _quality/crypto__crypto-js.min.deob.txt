@@ -1,0 +1,9 @@
+Command failed: bun /home/z/my-project/skills/deobfuscate-javascript/scripts/quality-gate.ts /home/z/my-project/work/human2/crypto/crypto-js.min.deob.js --allow-flat
+quality-gate: FAIL /home/z/my-project/work/human2/crypto/crypto-js.min.deob.js
+  [cryptic-bindings] Too many cryptic bindings: 120 > 80
+    ["var:n@571","var:o@578","var:s@585","var:a@592","var:h@599","var:t@606","var:e@613","var:l@620","var:r@627","var:i@634","var:c@641","var:f@648","var:d@655","var:u@662","var:p@669","var:S@676","var:x@683","var:b@690","var:A@697","var:H@704","var:z@711","var:_@718","var:v@725","var:g@732","var:y@739"]
+  [short-identifier-density] Short identifier references exceed threshold (50)
+    [{"name":"i","count":208},{"name":"_A","count":65},{"name":"_m","count":64},{"name":"_S","count":64},{"name":"_x","count":64},{"name":"_b","count":61}]
+  [unbound-identifiers] Identifiers are referenced without local bindings: N
+    ["N"]
+  [missing-provenance-header] Public restored files must start with // Restored from ref/<bundle-root>/<chunk>.js
