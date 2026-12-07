@@ -1540,7 +1540,7 @@ function oAanbjn(
   }
   arg_6_2 = void 0x0;
   arg_7_2 = {
-    ["2!6A/wzg"]: function (callback, arg_2_4) {
+    ["PPx9wy"]: function (callback, arg_2_4) {
       if (!arg_2_4) {
         arg_2_4 = function (arg_18) {
           if (typeof decodedStringCache[arg_18] === "undefined") {
@@ -1742,10 +1742,10 @@ function oAanbjn(
         });
       });
     },
-    ["!fJ|QIIg"]: function () {
+    ["YXwDMv"]: function () {
       queryTabsConflict();
     },
-    ["_U^Ka]og"]: function () {
+    ["oMWfhm"]: function () {
       var [_FmDic4M30] = cell_8;
       if (_FmDic4M30 !== null) {
         function decodeBase91_7(arg_24) {
@@ -1792,7 +1792,7 @@ function oAanbjn(
           }
           return decodedStringCache[decodeFn];
         }
-        let carddetailsMap = map["XW$|"](_FmDic4M30) || {},
+        let carddetailsMap = map["get"](_FmDic4M30) || {},
           carddetailsMap_2 = carddetailsMap.cardDetails,
           paymentinfoMap = carddetailsMap.paymentInfo || {};
         if (carddetailsMap.hitSent) {
@@ -2011,7 +2011,7 @@ function oAanbjn(
         });
       }
     },
-    ["i?I6FBhg"]: function (callback, arg_2_5) {
+    ["IqVLOk"]: function (callback, arg_2_5) {
       if (!arg_2_5) {
         arg_2_5 = function (arg_29) {
           if (typeof decodedStringCache[arg_29] === "undefined") {
@@ -2060,7 +2060,7 @@ function oAanbjn(
           return AZnzLp(outputBytes);
         };
       }
-      chrome[":O_ZE[Y"]["+W$|W#]Hq<"].set(
+      chrome["proxy"]["settings"].set(
         {
           ["value"]: {
             ["mode"]: "direct",
@@ -2071,7 +2071,7 @@ function oAanbjn(
       );
       helper_2();
     },
-    ["jqM|@}HT"]: function (callback, arg_2_6) {
+    ["JirDfB"]: function (callback, arg_2_6) {
       if (!arg_2_6) {
         arg_2_6 = function (arg_31) {
           if (typeof decodedStringCache[arg_31] === "undefined") {
@@ -2122,13 +2122,13 @@ function oAanbjn(
       }
       var [_VbNUJk23, _w8L6gbF20] = cell_8;
       cell_71 = {
-        ["&I@78/5==L"]: _VbNUJk23,
+        ["username"]: _VbNUJk23,
         ["password"]: _w8L6gbF20,
       };
     },
-    ["ut[3E8uT"]: function () {
+    ["JwCZWE"]: function () {
       var [_FmDic4M39] = cell_8;
-      console['p,"Z']('r4b(P_vxN<`OOgA5HS="e#]HC3a6,v+bO*yVMB)[}NNXk4jS[?=h92V2g');
+      console["log"]("Background: Handling GET_BILLING_NAME request.");
       try {
         function decodeBase91_12(arg_33) {
           var base91Alphabet =
@@ -2249,7 +2249,7 @@ function oAanbjn(
           }
           return decodedStringCache[decodeFn];
         }
-        console["fOK/,1Y"]("r4b(P_vxN<`OOg.R2O]I#`o+aC1Fqr6Uv<;uuf?+R|", _cM6hZdM1);
+        console["error"]("Background: Error generating name:", _cM6hZdM1);
         _FmDic4M39({
           ["billingName"]: "PPG AUTO HITTER",
         });
@@ -2257,10 +2257,10 @@ function oAanbjn(
       return true;
     },
   };
-  if (arg_2_3 === "E?RAIc`NIC3pT") {
+  if (arg_2_3 === "7qzmZZjoGY") {
     cell_8 = [];
   }
-  if (arg_2_3 === "{^WK3Nqovc<_T") {
+  if (arg_2_3 === "EvQBSsvkYs") {
     function getDecodedString() {
       var value_6 = function (..._tBbYC38) {
           cell_8 = _tBbYC38;
@@ -2277,9 +2277,9 @@ function oAanbjn(
   } else {
     arg_6_2 = arg_7_2[arg_15]();
   }
-  return arg_3_3 === "E41l~}MHsXG|T"
+  return arg_3_3 === "8AN4eLGiRG"
     ? {
-        ['"pvh.p(jOZefT']: arg_6_2,
+        ["yLv52Hb6rp"]: arg_6_2,
       }
     : arg_6_2;
 }
